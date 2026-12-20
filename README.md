@@ -51,6 +51,12 @@ object-oriented programming.
 
 ♡ ─────────── ୨୧ ─────────── ♡
 
+
+### ୨୧ 𝓛𝓲𝓽𝓽𝓵𝓮 𝓿𝓲𝓼𝓲𝓽𝓸𝓻𝓼
+
+<img src="https://komarev.com/ghpvc/?username=SamWolffy&color=ffb7d5&style=for-the-badge&label=VISITORS"/>
+
+
 ### 🌷 𝓣𝓱𝓪𝓷𝓴𝓼 𝓯𝓸𝓻 𝓿𝓲𝓼𝓲𝓽𝓲𝓷𝓰!
 
 *Made with love, curiosity and a little bit of magic.*
