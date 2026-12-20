@@ -75,7 +75,6 @@ object-oriented programming.
 
 ฅ(˶ᵔ ᵕ ᵔ˶)ฅ
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:B9DFFF,100:FFB7D5&height=120&section=footer"/>
-
+<img width="100%" src="./footer.png" alt="Thanks for visiting my little world!"/>
 </div>
 
