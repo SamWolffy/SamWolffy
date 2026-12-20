@@ -42,6 +42,16 @@
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamWolffy&layout=compact&bg_color=F0F8FF&title_color=8BBDE8&text_color=85738D&border_color=B9DFFF"/>
 
+
+♡ ─────────── ୨୧ ─────────── ♡
+
+### 🐾 𝓜𝔂 𝓵𝓲𝓽𝓽𝓵𝓮 𝓬𝓸𝓭𝓲𝓷𝓰 𝓳𝓸𝓾𝓻𝓷𝓮𝔂
+
+<img width="100%" src="https://raw.githubusercontent.com/SamWolffy/SamWolffy/output/snake.svg" alt="Pastel contribution snake"/>
+
+*Little steps, big dreams! ♡*
+
+
 ♡ ─────────── ୨୧ ─────────── ♡
 
 ### 🐾 𝓜𝔂 𝓵𝓲𝓽𝓽𝓵𝓮 𝓹𝓻𝓸𝓳𝓮𝓬𝓽𝓼
