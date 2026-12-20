@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7D5,100:B9DFFF&height=180&section=header&text=SamWolffy&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+<img width="100%" src="./header.png" alt="SamWolffy - Software Engineering"/>
 
 # ୨୧ 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓵𝓲𝓽𝓽𝓵𝓮 𝔀𝓸𝓻𝓵𝓭 ♡
 
