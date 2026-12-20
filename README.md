@@ -7,6 +7,8 @@
 
 🐈 🎀 ☁️
 
+<img src="./coding-cat.gif" width="250" alt="Cute coding cat"/>
+
 *Turning little ideas into lines of code.*
 
 ♡ ─────────── ୨୧ ─────────── ♡
