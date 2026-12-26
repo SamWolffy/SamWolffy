@@ -1,0 +1,46 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="440" height="210" viewBox="0 0 440 210">
+  <rect x="1" y="1" width="438" height="208"
+        rx="16" fill="#F0F8FF" stroke="#B9DFFF"/>
+  <g font-family="Verdana, sans-serif">
+    <text x="24" y="36" font-size="18"
+          font-weight="bold" fill="#648FB8">
+      ♡ My little languages
+    </text>
+    <rect x="24" y="58" width="294.0869197955822" height="12" fill="#FFB7D5"/><rect x="318.0869197955822" y="58" width="57.29256240233138" height="12" fill="#B9DFFF"/><rect x="375.3794821979136" y="58" width="38.89039996621194" height="12" fill="#E5D5FA"/><rect x="414.26988216412553" y="58" width="1.7301178358744773" height="12" fill="#D98AAF"/>
+    
+    <circle cx="30" cy="92" r="5" fill="#FFB7D5"/>
+    <text x="44" y="96" fill="#85738D"
+          font-size="12">Java</text>
+    <text x="410" y="96" fill="#85738D"
+          font-size="12" text-anchor="end">
+      75.0%
+    </text>
+    
+    <circle cx="30" cy="109" r="5" fill="#B9DFFF"/>
+    <text x="44" y="113" fill="#85738D"
+          font-size="12">CSS</text>
+    <text x="410" y="113" fill="#85738D"
+          font-size="12" text-anchor="end">
+      14.6%
+    </text>
+    
+    <circle cx="30" cy="126" r="5" fill="#E5D5FA"/>
+    <text x="44" y="130" fill="#85738D"
+          font-size="12">HTML</text>
+    <text x="410" y="130" fill="#85738D"
+          font-size="12" text-anchor="end">
+      9.9%
+    </text>
+    
+    <circle cx="30" cy="143" r="5" fill="#D98AAF"/>
+    <text x="44" y="147" fill="#85738D"
+          font-size="12">JavaScript</text>
+    <text x="410" y="147" fill="#85738D"
+          font-size="12" text-anchor="end">
+      0.4%
+    </text>
+    
+  </g>
+</svg>
