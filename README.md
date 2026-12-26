@@ -36,11 +36,14 @@
 
 ♡ ─────────── ୨୧ ─────────── ♡
 
+
 ### ☁️ 𝓜𝔂 𝓖𝓲𝓽𝓗𝓾𝓫 𝓼𝓽𝓪𝓽𝓼
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=SamWolffy&show_icons=true&bg_color=FFF5FA&title_color=D98AAF&text_color=85738D&icon_color=8BBDE8&border_color=FFB7D5"/>
+<img width="48%" src="./assets/stats.svg" alt="GitHub Stats"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamWolffy&layout=compact&bg_color=F0F8FF&title_color=8BBDE8&text_color=85738D&border_color=B9DFFF"/>
+<img width="48%" src="./assets/languages.svg" alt="Most Used Languages"/>
+
+*Growing a little more every day! ♡*
 
 
 ♡ ─────────── ୨୧ ─────────── ♡
